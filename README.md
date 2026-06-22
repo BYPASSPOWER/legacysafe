@@ -133,6 +133,12 @@ Azure Cloud Infrastructure
 
 ## Author
 
+
+
+SCREENSHOTS
+<img width="284" height="575" alt="LegacySafe_Screenshot" src="https://github.com/user-attachments/assets/2dab5b62-def5-4ee0-9636-dbd7a5d566b5" />
+
+
 Godspower Anamele
 
 Platform Engineer | AWS | Kubernetes | Terraform | Argo CD | GitOps | DevSecOps
